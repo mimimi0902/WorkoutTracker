@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="workout-story-map" name="筋トレ記録アプリ">
-        <mxGraphModel dx="2053" dy="941" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1480" pageHeight="970" math="0" shadow="0">
+        <mxGraphModel dx="1303" dy="941" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1480" pageHeight="970" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -31,7 +31,7 @@
                 <mxCell id="n9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f3e9;strokeColor=#a2d5b8;fontColor=#17603b;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacing=10;arcSize=12;" value="第1段階  ｜  MVP・優先して開発する機能" vertex="1">
                     <mxGeometry height="48" width="1405" x="35" y="308" as="geometry"/>
                 </mxCell>
-                <mxCell id="n10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1fbf5;strokeColor=#87c8a3;fontColor=#17243a;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;arcSize=12;" value="□ 種目を選択する" vertex="1">
+                <mxCell id="n10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1fbf5;strokeColor=#87c8a3;fontColor=#17243a;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;arcSize=12;" value="&lt;span style=&quot;color: rgb(23, 36, 58);&quot;&gt;✓&amp;nbsp;&lt;/span&gt;&amp;nbsp;種目を選択する" vertex="1">
                     <mxGeometry height="65" width="445" x="35" y="371" as="geometry"/>
                 </mxCell>
                 <mxCell id="n11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1fbf5;strokeColor=#87c8a3;fontColor=#17243a;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;arcSize=12;" value="✓ 重量・回数・セット数を入力する" vertex="1">

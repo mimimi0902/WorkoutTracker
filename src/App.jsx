@@ -6,6 +6,33 @@ function App() {
   const [weight, setWeight] = useState('')
   const [reps, setReps] = useState('')
   const [sets, setSets] = useState('')
+  const saveRecord = () => {
+  if (!exercise || !weight || !reps || !sets) {
+    alert('すべての項目を入力してください')
+    return
+  }
+
+  const record = {
+    date: new Date().toLocaleDateString('ja-JP'),
+    exercise: exercise,
+    weight: Number(weight),
+    reps: Number(reps),
+    sets: Number(sets)
+  }
+
+  const records = JSON.parse(
+    localStorage.getItem('workoutRecords') || '[]'
+  )
+
+  records.push(record)
+
+  localStorage.setItem(
+    'workoutRecords',
+    JSON.stringify(records)
+  )
+
+  alert('記録を保存しました！')
+}
 
   return (
     <main>
@@ -60,6 +87,7 @@ function App() {
       <p>重量：{weight} kg</p>
       <p>回数：{reps} 回</p>
       <p>セット数：{sets} セット</p>
+      <button onClick={saveRecord}>記録を保存する</button>
     </main>
   )
 }
